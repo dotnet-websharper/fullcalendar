@@ -3,9 +3,9 @@ namespace System
 open System.Reflection
 
 [<assembly: AssemblyVersionAttribute("11.0.0.0")>]
-[<assembly: AssemblyFileVersionAttribute("11.0.0.1")>]
+[<assembly: AssemblyFileVersionAttribute("11.0.0.781")>]
 do ()
 
 module internal AssemblyVersionInformation =
     let [<Literal>] AssemblyVersion = "11.0.0.0"
-    let [<Literal>] AssemblyFileVersion = "11.0.0.1"
+    let [<Literal>] AssemblyFileVersion = "11.0.0.781"
